@@ -1,0 +1,26 @@
+### Criar uma transação (valor em centavos)
+POST http://localhost:8080/api/transactions
+Content-Type: application/json
+
+{
+  "description": "Almoço no restaurante",
+  "category": "FOOD",
+  "amountInCents": 3590
+}
+
+### Listar todas
+GET http://localhost:8080/api/transactions
+
+### Listar por categoria
+GET http://localhost:8080/api/transactions/category/FOOD
+
+### Resumo por categoria
+GET http://localhost:8080/api/transactions/category/FOOD/summary
+
+### Assistente por texto
+POST http://localhost:8080/api/assistant/text
+Content-Type: application/json
+
+{
+  "message": "Quanto eu gastei com alimentação?"
+}
